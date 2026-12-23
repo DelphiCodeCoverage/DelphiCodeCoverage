@@ -462,7 +462,7 @@ begin
     nil,
     nil,
     True,
-    CREATE_NEW_PROCESS_GROUP + NORMAL_PRIORITY_CLASS + DEBUG_PROCESS,
+    CREATE_NEW_PROCESS_GROUP + NORMAL_PRIORITY_CLASS + DEBUG_ONLY_THIS_PROCESS,
     nil,
     WorkingDir,
     StartInfo,
